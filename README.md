@@ -3,7 +3,7 @@
 ## How to Run
 1. Install dependencies:  
    `pip install -r requirements.txt`
-2. Ensure `Scoreboard Test.xlsx` is in the same directory.
+2. Ensure `scoreboard_test.xlsx` is in the same directory.
 3. Run the script:  
    `python main.py`
 
